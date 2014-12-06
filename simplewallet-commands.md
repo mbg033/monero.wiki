@@ -1,9 +1,10 @@
 # simplewallet commands
 
 ## Motivation
+* Avoid too many top-level commands.
+* Consistent behavior.
 
-Avoid too many top-level commands.
-Consistent behavior.
+## Commands
 
     view
       view balance
