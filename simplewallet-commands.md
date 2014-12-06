@@ -15,5 +15,10 @@
 
     set
       set seed_language
+
+      set mixin <number> # sets default transaction mixin factor
+
+      set fee <amount> # sets default transaction fee
+
       set balance (you wish!!)
 
