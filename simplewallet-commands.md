@@ -10,11 +10,13 @@
       view balance
       view seed
       view seed_language
-        (or seed-language, but seed_language is the attribute name used in JSON data, so perhaps we should use that)
+        (or "view seed-language", but seed_language is the attribute name used in JSON data, so perhaps we should use that)
+        (or "view seed language" if it's not important to match the internal attribute names.)
   
 
     set
       set seed_language
+        (or "set seed language")
 
       set mixin <number> # sets default transaction mixin factor
 
