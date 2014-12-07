@@ -10,6 +10,7 @@
       view balance
 
       view seed
+        view seed [words] (default is to view as electrum words)
         view seed hex
         view seed base58 (would have to decide on a base58 prefix for spend and view keys?)
 
