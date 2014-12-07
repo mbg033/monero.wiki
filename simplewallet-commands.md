@@ -8,7 +8,11 @@
 
     view
       view balance
+
       view seed
+        view seed hex
+        view seed base58 (would have to decide on a base58 prefix for spend and view keys?)
+
       view seed_language
         (or "view seed-language", but seed_language is the attribute name used in JSON data, so perhaps we should use that)
         (or "view seed language" if it's not important to match the internal attribute names.)
