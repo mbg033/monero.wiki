@@ -9,10 +9,17 @@
     view
       view balance
 
+      view viewkey
+        view viewkey [hex | base58] # default is "hex"
+
+      view spendkey
+        view spendkey [hex | base58] # default is "hex"
+
       view seed
-        view seed [words] (default is to view as electrum words)
+        # note that in effect "view seed" is the same as "view spendkey"
+        view seed [words] # default is to view as electrum words
         view seed hex
-        view seed base58 (would have to decide on a base58 prefix for spend and view keys?)
+        view seed base58 # would have to decide on a base58 prefix for spend and view keys?
 
       view seed_language
         (or "view seed-language", but seed_language is the attribute name used in JSON data, so perhaps we should use that)
@@ -27,5 +34,5 @@
 
       set fee <amount> # sets default transaction fee
 
-      set balance (you wish!!)
+
 
