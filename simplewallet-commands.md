@@ -16,7 +16,7 @@
         view spendkey [hex | base58] # default is "hex"
 
       view seed
-        # note that in effect "view seed" is the same as "view spendkey"
+        # note that in effect "view seed" with hex and base58 is the same as "view spendkey"
         view seed [words | hex | base58]
 
         # default is to view as electrum words
