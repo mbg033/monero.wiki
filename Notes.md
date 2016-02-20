@@ -1,12 +1,8 @@
-# Notes!
+# Notes
 
-
-* 2016-02-20: 
-> tests/core_tests target failed to build:
-> 
-
-
-`
+### 2016-02-20: 
+tests/core_tests target failed to build:
+```
 16:53:43: Running steps for project bitmonero...
 16:53:43: Starting: "/usr/bin/make" -j4
 -- Could not find DEVELOPER_LOCAL_TOOLS in env (not required)
@@ -576,4 +572,5 @@ make: *** [all] Error 2
 Error while building/deploying project bitmonero (kit: Desktop Qt 5.5.1 GCC 64bit)
 When executing step "Make"
 16:53:56: Elapsed time: 00:13.
-`
+```
+
