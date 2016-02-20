@@ -3,6 +3,7 @@
 
 * 2016-02-20: 
 tests/core_tests target failed to build:
+> 
 `
 16:53:43: Running steps for project bitmonero...
 16:53:43: Starting: "/usr/bin/make" -j4
